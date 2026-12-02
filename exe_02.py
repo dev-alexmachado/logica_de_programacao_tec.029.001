@@ -1,3 +1,23 @@
+nome = input("Informe o nome: ").strip().title()
+massa = float(input("Informe a massa em kg: ").replace(',','.'))
+altura = float(input("Informe a altura em metros: ").replace(',','.'))
+imc = massa/(altura**2)
+
+print(f"{nome}, seu IMC é {imc:.2f}")
+
+if imc < 18.5:
+    print(f"Você está abaixo do peso.")
+elif imc < 25:
+    print(f"Você está no peso ideal.")
+elif imc < 30:
+    print(f"Você está acima do peso.")
+elif imc < 35:
+    print(f"Você está obeso.")
+elif imc < 40:
+    print(f"Você está com obesidade nível 2.")
+else:
+    print(f"Você está com obesidade mórbida.")
+
 # TODO: Crie um programa que receba do usuário o nome, a massa e
 # a altura, e calcule seu IMC (Índice de Massa Corporal).
 # Após mostrar o IMC, o programa deve informar de acordo com o
